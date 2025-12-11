@@ -16,6 +16,8 @@ Contenu : triple écran, PC cible, zone de soudure, imprimante 3D, Alfa, Flipper
   
 🔗 Lien : [[post LinkedIn](https://www.linkedin.com/posts/charles-mordelet-00337436a_genesis0-artificialintelligence-llm-activity-7339743833867337728-vdAI?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFuI1gMBtncmS70X4IgyACi7uAvtu1imfF4)]
 
+📎 Ressource : [Architecture](https://gist.github.com/zeroday450/4c30b42601c202c9abe58a55a47676e3)]
+
 - **GENESIS.1/2/3 — Évolution du projet (NVMe → micro-PC → agent autonome)**
   
 🔗 Lien : [[post LinkedIn](https://www.linkedin.com/posts/charles-mordelet-00337436a_ia-llm-innovation-activity-7360997229370703876-oPFy?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFuI1gMBtncmS70X4IgyACi7uAvtu1imfF4)]
