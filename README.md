@@ -1,4 +1,4 @@
-# 🧭 Sommaire des travaux - Offensive Engineering, IA locale & stratégie cognitive
+# Sommaire des travaux - Offensive Engineering, IA locale & stratégie cognitive
 
 Je centralise ici mes projets majeurs, séries thématiques et travaux en cours.
 
